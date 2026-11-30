@@ -1,7 +1,5 @@
 # 1.Mini-Pipeline-ETL-de-Ventas-E-commerce
 
-# 🛒 Mini-Pipeline ETL de Ventas E-commerce
-
 ## 📌 ¿Qué es este proyecto?
 
 Este proyecto es una práctica de **procesamiento y limpieza de datos (ETL: Extract, Transform, Load)** desarrollada en Python puro. 
