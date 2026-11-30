@@ -52,3 +52,5 @@ flowchart TD
     N --> O[Buscar producto más rentable en el diccionario]
     O --> P[Imprimir Reporte Final]
 ```
+## Flujo de trabajo
+Requisitos lógicos (qué pide el problema) ➡️ Flowchart (diseño visual de la lógica) ➡️ Comentarios en el código (dividir en micropasos tipo FCC) ➡️ Escribir código ➡️ Consulta puntual a la IA (solo para dudas de sintaxis o bloqueos)
