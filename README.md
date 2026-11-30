@@ -9,7 +9,7 @@ En un entorno real de e-commerce, las bases de datos suelen recibir registros co
 
 ## ⚙️ ¿Qué hace el código paso a paso?
 
-El script `etl_ventas.py` procesa los datos en 3 grandes etapas:
+Este script procesa los datos en 3 grandes etapas:
 
 ### 1. Extracción y Limpieza (`Extract & Transform`)
 - **Separación de campos**: Toma cada cadena de texto y la divide por el delimitador `|` mediante el método `.split("|")`.
