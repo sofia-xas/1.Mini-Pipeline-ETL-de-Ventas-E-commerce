@@ -6,7 +6,6 @@ Este proyecto es una práctica de **procesamiento y limpieza de datos (ETL: Extr
 
 En un entorno real de e-commerce, las bases de datos suelen recibir registros con errores de captura (valores nulos, espacios no deseados, precios negativos o cantidades erróneas). El objetivo de este programa es transformar una lista de ventas en bruto llena de errores en un **reporte de ingresos limpio y fiable**.
 
----
 
 ## ⚙️ ¿Qué hace el código paso a paso?
 
@@ -29,7 +28,6 @@ Con los datos que superan los filtros de calidad:
 - Acumula las ventas de cada producto en el diccionario `ventas_por_producto`.
 - Al finalizar el bucle, calcula el **ticket promedio** (`ingreso_total / validos`) y determina el **producto más rentable**.
 
----
 
 ## 🔀 Diagrama del Flujo Lógico (Mapa del Código)
 
