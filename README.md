@@ -1,5 +1,8 @@
 # 1.Mini-Pipeline-ETL-de-Ventas-E-commerce
 
+## Flujo de trabajo
+Requisitos lógicos (qué pide el problema) ➡️ Flowchart (diseño visual de la lógica) ➡️ Comentarios en el código (dividir en micropasos tipo FCC) ➡️ Escribir código ➡️ Consulta puntual a la IA (solo para dudas de sintaxis o bloqueos)
+
 ## ¿Qué es este proyecto?
 
 Este proyecto es una práctica de **procesamiento y limpieza de datos (ETL: Extract, Transform, Load)** desarrollada en Python puro. 
@@ -52,5 +55,3 @@ flowchart TD
     N --> O[Buscar producto más rentable en el diccionario]
     O --> P[Imprimir Reporte Final]
 ```
-## Flujo de trabajo
-Requisitos lógicos (qué pide el problema) ➡️ Flowchart (diseño visual de la lógica) ➡️ Comentarios en el código (dividir en micropasos tipo FCC) ➡️ Escribir código ➡️ Consulta puntual a la IA (solo para dudas de sintaxis o bloqueos)
